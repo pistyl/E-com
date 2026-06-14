@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CYCAS BEAUTY</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .fade-in-up {
+        animation: fadeInUp 1s ease-out forwards;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Header -->
+    <header
+      id="navbar"
+      class="fixed w-full top-0 left-0 z-50 transition bg-transparent"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <h1 class="text-2xl font-bold text-pink-600">
+          CYCAS BEAUTY COSMETIQUE
+        </h1>
+        <nav class="hidden md:flex gap-8 font-medium">
+          <a href="#produits" class="text-white hover:text-pink-600 transition"
+            >Produits</a
+          >
+          <a href="#about" class="text-white hover:text-pink-600 transition"
+            >À propos</a
+          >
+          <a href="#contact" class="text-white hover:text-pink-600 transition"
+            >Contact</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section
+      class="h-screen bg-cover bg-center flex items-center justify-center relative"
+      style="
+        background-image: url('https://images.unsplash.com/photo-1594035910387-fea47794261d?auto=format&fit=crop&w=1600&q=80');
+      "
+    >
+      <div class="absolute inset-0 bg-black"></div>
+      <div class="relative text-center text-white max-w-2xl fade-in-up px-4">
+        <h2 class="text-5xl md:text-6xl font-extrabold mb-6">
+          Élégance & Raffinement
+        </h2>
+        <p class="text-lg md:text-xl mb-8">
+          Découvrez nos produits uniques pour révéler votre personnalité.
+        </p>
+        <a
+          href="#produits"
+          class="bg-pink-600 px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:bg-pink-500 transition inline-flex items-center gap-2"
+        >
+          Voir nos produits <i class="ph ph-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Produits -->
+    <section id="produits" class="py-24 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16">Nos Collections</h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-12">
+          <!-- Produit 1 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/Creme_Sublimatrice_Formule_initiale_webp.webp?v=1753092887&width=500"
+              alt="Parfum Luxe"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">Creme Sublimatrice</h3>
+              <p class="mb-4 text-gray-600">
+                Chic et élégant, idéal pour vos soirées.
+              </p>
+              <a
+                href="https://origine-cosmetiques.com/cdn/shop/files/Brume_de_parfum_Monoi_Origine_2e46a294-ba6e-4ed1-aba3-9cf7ebfbe2b5.webp?v=1752248422&width=500"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+
+          <!-- Produit 2 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/brume-de-parfum-monoi-escale-a-moorea.jpg?v=1757082081&width=800"
+              alt="Parfum Floral"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">brume de parfum monoi</h3>
+              <p class="mb-4 text-gray-600">
+                Des notes douces et fleuries envoûtantes.
+              </p>
+              <a
+                href="https://photo-cdn2.icons8.com/l5HE0yY0DtH3mbFA_3-YmJmJIJpNZfgbYPcYfnvKlaA/rs:fit:288:266/czM6Ly9pY29uczgu/bW9vc2UtcHJvZC5h/c3NldHMvYXNzZXRz/L2VkaXRvci9vYmpl/Y3QvMjY2LzY5ZjFk/NGE0LWMyOWEtNGRm/NS05ZDhmLTkyY2Rj/NWU4YTJlMi5wbmc.webp"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+
+          <!-- Produit 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/brume-monoi-200ml.webp?v=1757320501&width=800"
+              alt="Parfum Oriental"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">Parfum Oriental</h3>
+              <p class="mb-4 text-gray-600">
+                Une fragrance chaude et sensuelle.
+              </p>
+              <a
+                href="https://wa.me/221775374287?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Parfum%20Oriental"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+
+          <!-- Produit 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/huile-satinante-de-beaute-monoi-escale-a-moorea.jpg?v=1749829455&width=800"
+              alt="Parfum Oriental"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">Huile satinante</h3>
+              <p class="mb-4 text-gray-600">
+                Une fragrance chaude et sensuelle.
+              </p>
+              <a
+                href="https://wa.me/221775374287?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Parfum%20Oriental"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+          <!-- Produit 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/leau-fraiche-de-beaute.webp?v=1757078021&width=120"
+              alt="Parfum Oriental"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">Eau fresh de beauty</h3>
+              <p class="mb-4 text-gray-600">
+                Une fragrance chaude et sensuelle.
+              </p>
+              <a
+                href="https://wa.me/221775374287?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Parfum%20Oriental"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+          <!-- Produit 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-xl overflow-hidden group relative"
+          >
+            <img
+              src="https://origine-cosmetiques.com/cdn/shop/files/baume-ultra-riche-au-karite-fleur-de-frangipanier-voyage-balinais.jpg?v=1739575326&width=800"
+              alt="Parfum Oriental"
+              class="w-full h-72 object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="p-6 text-center">
+              <h3 class="text-xl font-semibold mb-2">Baume de karite</h3>
+              <p class="mb-4 text-gray-600">
+                Une fragrance chaude et sensuelle.
+              </p>
+              <a
+                href="https://wa.me/221775374287?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Parfum%20Oriental"
+                target="_blank"
+                class="bg-pink-600 text-white px-6 py-3 rounded-full inline-flex items-center gap-2 hover:bg-pink-500 transition"
+              >
+                <i class="ph ph-whatsapp-logo text-lg"></i> Commander
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="py-20 bg-neutral-50">
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <!-- Texte -->
+        <div>
+          <h2 class="text-3xl font-bold text-gray-800 mb-4">
+            À propos de
+            <span class="text-pINK-600">CYCAS BEAUTY</span>
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Depuis plus de 5 ans à,
+            <strong>CYCAS BEAUTY</strong> vous invite à découvrir un espace de
+            détente unique, où chaque soin est pensé pour harmoniser le corps et
+            l’esprit.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Notre institut vous propose une expérience authentique, alliant
+            techniques traditionnelles et bien-être moderne. Notre mission :
+            <em>vous offrir un moment de sérénité totale</em>.
+          </p>
+          <a
+            href="#reservation"
+            class="inline-flex items-center rounded-full bg-pink-600 text-white px-6 py-3 font-medium hover:bg-purple-700 transition"
+          >
+            voir plus
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div class="relative">
+          <img
+            src="https://origine-cosmetiques.com/cdn/shop/files/Huile_satinante_Croisiere_a_Hawai.webp?v=1752248170&width=700"
+            alt="Ambiance du spa"
+            class="rounded-2xl shadow-lg"
+          />
+          <div
+            class="absolute -bottom-6 -right-6 bg-white shadow-xl rounded-2xl p-4"
+          >
+            <p class="text-pink-600 font-bold text-lg">5+ ans</p>
+            <p class="text-gray-500 text-sm">d’expertise</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-8">Restons en contact</h2>
+        <p class="mb-6 text-gray-600">
+          Besoin d’aide ou envie de passer une commande rapide ? Contactez-nous
+          directement sur WhatsApp.
+        </p>
+        <a
+          href="https://wa.me/221775374287?text=Bonjour%2C%20je%20souhaite%20avoir%20plus%20d%27informations"
+          target="_blank"
+          class="bg-green-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg inline-flex items-center gap-2 hover:bg-green-500 transition"
+        >
+          <i class="ph ph-whatsapp-logo text-xl"></i> Discuter sur WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section
+      id="contact"
+      class="py-20 bg-neutral-100 border-t border-neutral-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start"
+      >
+        <div class="reveal">
+          <h2 class="text-3xl font-semibold text-neutral-900 mb-4">Contact</h2>
+          <p class="mb-3">📍 Saly, Sénégal</p>
+          <p class="mb-3">📞 +221 77 294 99 49</p>
+          <p class="mb-6">✉️ contact@gmail.com</p>
+          <div class="rounded-2xl overflow-hidden ring-1 ring-neutral-300">
+            <iframe
+              class="w-full h-64"
+              src="https://maps.google.com/maps?q=Saly%2C%20S%C3%A9n%C3%A9gal&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+        <div class="reveal">
+          <h2 class="text-3xl font-semibold text-neutral-900 mb-4">
+            Horaires & Newsletter
+          </h2>
+          <ul
+            class="text-sm text-neutral-700 grid grid-cols-2 gap-x-8 gap-y-2 mb-6"
+          >
+            <li>Lun–Ven : 10h – 20h</li>
+            <li>Sam : 10h – 19h</li>
+            <li>Dim : 11h – 18h</li>
+            <li>Jours fériés : fermé</li>
+          </ul>
+          <form
+            class="bg-white rounded-2xl p-5 ring-1 ring-neutral-200 flex gap-3"
+          >
+            <input
+              type="email"
+              placeholder="Votre email"
+              class="flex-1 rounded-xl border-neutral-300 focus:ring-purple-300 px-3 py-2"
+            />
+            <button
+              type="button"
+              class="rounded-xl bg-purple-600 text-white px-4 py-2 font-medium hover:bg-purple-700"
+            >
+              S'abonner
+            </button>
+          </form>
+          <div class="mt-6 flex items-center gap-4 text-neutral-500">
+            <a href="#" aria-label="Instagram" class="hover:text-neutral-800"
+              ><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm6.5-.75a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="Facebook" class="hover:text-neutral-800"
+              ><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M13 22v-9h3l1-4h-4V6.5A1.5 1.5 0 0 1 14.5 5H17V1h-3.5A4.5 4.5 0 0 0 9 5.5V9H6v4h3v9h4Z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="TikTok" class="hover:text-neutral-800"
+              ><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 3a6 6 0 0 0 5 5v3a9 9 0 1 1-9-9h4Z" /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-white border-t border-neutral-200 py-8 text-sm">
+      <div
+        class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4"
+      >
+        <p class="text-neutral-500">
+          © 2025 CYCAS BEAUTY. Tous droits réservés.
+        </p>
+        <nav class="flex items-center gap-6 text-neutral-600">
+          <a href="#" class="hover:text-neutral-900">Mentions légales</a>
+          <a href="#" class="hover:text-neutral-900"
+            >Politique de confidentialité</a
+          >
+          <a href="#galerie" class="hover:text-neutral-900">Galerie</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Script Navbar Scroll -->
+    <script>
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add("bg-white", "shadow");
+          navbar.classList.remove("bg-transparent");
+        } else {
+          navbar.classList.remove("bg-white", "shadow");
+          navbar.classList.add("bg-transparent");
+        }
+      });
+    </script>
+  </body>
+</html>
